@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-user',
@@ -6,4 +7,13 @@ import { Component } from '@angular/core';
   templateUrl: './user.html',
   styleUrl: './user.css',
 })
-export class User {}
+export class UserComponent {
+
+  constructor(private router: Router) {}
+
+  logout() {
+    console.log('User logout button clicked');
+    localStorage.clear();
+    this.router.navigate(['/']);
+  }
+}

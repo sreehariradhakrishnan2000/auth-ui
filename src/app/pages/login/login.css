@@ -1,0 +1,49 @@
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #6d28d9 0%, #7c3aed 40%, #a78bfa 100%);
+}
+
+.login-card {
+  width: min(420px, 95%);
+  border-radius: 1.2rem;
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  overflow: hidden;
+}
+
+.login-header h2 {
+  margin: 0;
+}
+
+.login-header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.login-footer {
+  font-size: 0.95rem;
+}
+
+.login-footer strong {
+  color: #0f172a;
+}
+
+.login-error {
+  background: rgba(254, 226, 226, 0.9);
+  border-color: rgba(248, 113, 113, 0.5);
+  color: #b91c1c;
+}
+
+.login-error {
+  background: rgba(254, 226, 226, 0.9);
+  border-color: rgba(248, 113, 113, 0.5);
+  color: #b91c1c;
+}
+
+input[pInputText] {
+  min-height: 3rem;
+}
+
+:host ::ng-deep .p-button.p-button-lg {
+  min-height: 3.4rem;
+}

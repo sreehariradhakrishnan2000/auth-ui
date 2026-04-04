@@ -1,8 +1,12 @@
 import { Routes } from '@angular/router';
+import { LoginComponent } from './pages/login/login';
+import { AdminComponent } from './pages/admin/admin';
+import { UserComponent } from './pages/user/user';
+import { AuthGuard } from './guards/auth.guard';
 
 export const routes: Routes = [
-  { path: '', redirectTo: '/login', pathMatch: 'full' },
-  { path: 'login', loadComponent: () => import('./pages/login/login').then(m => m.Login) },
-  { path: 'admin', loadComponent: () => import('./pages/admin/admin').then(m => m.Admin) },
-  { path: 'user', loadComponent: () => import('./pages/user/user').then(m => m.User) }
+  { path: '', component: LoginComponent },
+
+  { path: 'admin', component: AdminComponent, canActivate: [AuthGuard] },
+  { path: 'user', component: UserComponent, canActivate: [AuthGuard] }
 ];
