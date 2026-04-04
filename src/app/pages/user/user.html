@@ -1,3 +1,29 @@
-<h2>User Dashboard</h2>
-<p>Normal user view</p>
-<button (click)="logout()">Logout</button>
+<div class="dashboard-shell user-shell">
+  <div class="dashboard-header">
+    <div>
+      <span class="badge">User</span>
+      <h1>Welcome back</h1>
+      <p>Access your dashboard, see recent activity, and manage your profile.</p>
+    </div>
+    <button pButton type="button" label="Logout" icon="pi pi-sign-out" class="logout-button p-button-outlined" (click)="logout()"></button>
+  </div>
+
+  <div class="dashboard-grid">
+    <p-card class="summary-card" header="Your role" subheader="{{ role | titlecase }}">
+      <p class="card-text">You have access to your personal workspace and can view your current tasks and notifications.</p>
+    </p-card>
+
+    <p-card class="summary-card" header="Next steps" subheader="Keep moving forward">
+      <p class="card-text">Check your latest updates, complete pending tasks, and review your profile settings.</p>
+    </p-card>
+
+    <div class="activity-panel">
+      <h2>Recent activity</h2>
+      <ul>
+        <li>Logged in successfully.</li>
+        <li>Viewed dashboard summary.</li>
+        <li>Updated password recently.</li>
+      </ul>
+    </div>
+  </div>
+</div>

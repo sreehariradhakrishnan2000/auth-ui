@@ -1,0 +1,99 @@
+.dashboard-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: #0f172a;
+}
+
+.user-shell {
+  background: linear-gradient(150deg, rgba(167, 139, 250, 0.12), rgba(236, 72, 153, 0.08));
+  border-radius: 1.5rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.15);
+  color: #5b21b6;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.dashboard-header h1 {
+  margin: 0.5rem 0 0.5rem;
+  font-size: 2.2rem;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #334155;
+  max-width: 600px;
+}
+
+.logout-button {
+  min-width: 150px;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.summary-card {
+  background: rgba(248, 113, 113, 0.1) !important;
+  border: 1px solid rgba(251, 146, 60, 0.24) !important;
+}
+
+.summary-card ::ng-deep .p-card-title {
+  color: #1e293b;
+}
+
+.summary-card ::ng-deep .p-card-subtitle {
+  color: #475569;
+}
+
+.card-text {
+  margin-top: 1rem;
+  color: #475569;
+}
+
+.activity-panel {
+  grid-column: span 2;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: rgba(236, 72, 153, 0.1);
+  border: 1px solid rgba(244, 114, 182, 0.28);
+}
+
+.activity-panel h2 {
+  margin-top: 0;
+  color: #1e293b;
+}
+
+.activity-panel ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #334155;
+}
+
+.activity-panel li {
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

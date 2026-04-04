@@ -1,36 +1,30 @@
-<div class="login-page flex justify-content-center align-items-center h-screen">
-  <p-card header="" styleClass="login-card shadow-5 surface-card">
-    <div class="login-header text-center mb-5">
-      <i class="pi pi-lock text-5xl text-blue-500 mb-3"></i>
-      <h2 class="text-3xl font-semibold mb-2">Secure Login</h2>
-      <p class="text-500 line-height-3">Sign in to access your admin or user dashboard.</p>
-    </div>
+<div class="main-container">
+  <div class="left-section">
+    <img src="assets/login-left.png" alt="login image" />
+  </div>
 
-    <div *ngIf="errorMessage" class="login-error p-3 mb-4 border-round surface-0 border-1 border-red-300 text-red-700">
-      {{ errorMessage }}
-    </div>
+  <div class="right-section">
+    <div class="login-card">
+      <h2>Hello!</h2>
+      <p class="subtitle">Sign Up to Get Started</p>
 
-    <div *ngIf="errorMessage" class="login-error p-3 mb-4 border-round surface-0 border-1 border-red-300 text-red-700">
-      {{ errorMessage }}
-    </div>
-
-    <div class="p-fluid">
-      <div class="field mb-4">
-        <label for="email" class="font-semibold">Email</label>
-        <input id="email" pInputText [(ngModel)]="email" placeholder="you@example.com" />
+      <div *ngIf="errorMessage" class="login-error">
+        {{ errorMessage }}
       </div>
 
-      <div class="field mb-5">
-        <label for="password" class="font-semibold">Password</label>
-        <input id="password" pInputText type="password" [(ngModel)]="password" placeholder="Enter your password" />
+      <div class="input-group">
+        <i class="pi pi-envelope"></i>
+        <input pInputText type="text" placeholder="Email Address" [(ngModel)]="email" />
       </div>
 
-      <button pButton label="Login" class="w-full p-button-lg" (click)="login()"></button>
-    </div>
+      <div class="input-group">
+        <i class="pi pi-lock"></i>
+        <input pInputText type="password" placeholder="Password" [(ngModel)]="password" />
+      </div>
 
-    <div class="login-footer text-center mt-5 text-500">
-      <p class="mb-2">Use <strong>admin@example.com</strong> or <strong>user@example.com</strong></p>
-      <p>Backend auth is required to complete sign in.</p>
+      <button pButton type="button" label="Login" class="login-btn p-button-raised" (click)="login()"></button>
+
+      <p class="forgot">Forgot Password?</p>
     </div>
-  </p-card>
+  </div>
 </div>

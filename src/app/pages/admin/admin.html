@@ -1,3 +1,35 @@
-<h2>Admin Dashboard</h2>
-<p>Only admin should see this</p>
-<button (click)="logout()">Logout</button>
+<div class="dashboard-shell">
+  <div class="dashboard-header">
+    <div>
+      <span class="badge">Admin</span>
+      <h1>Admin Control Panel</h1>
+      <p>Manage users, system health, and key configuration from one place.</p>
+    </div>
+    <button pButton type="button" label="Logout" icon="pi pi-sign-out" class="logout-button p-button-outlined" (click)="logout()"></button>
+  </div>
+
+  <div class="dashboard-grid">
+    <p-card class="summary-card" header="Active users" subheader="1,245 currently active">
+      <p class="card-text">Review user activity, approve requests, and maintain security across your platform.</p>
+    </p-card>
+
+    <p-card class="summary-card" header="Pending approvals" subheader="18 items awaiting review">
+      <p class="card-text">Quickly approve or reject outstanding access requests and workflow changes.</p>
+    </p-card>
+
+    <div class="action-panel">
+      <h2>Quick actions</h2>
+      <div class="button-row">
+        <button pButton type="button" label="Manage Users" class="p-button-rounded p-button-secondary"></button>
+        <button pButton type="button" label="System Settings" class="p-button-rounded p-button-secondary"></button>
+      </div>
+
+      <h2>Recent alerts</h2>
+      <ul>
+        <li>Security scan completed successfully.</li>
+        <li>New user registration pending approval.</li>
+        <li>Backup completed 12 minutes ago.</li>
+      </ul>
+    </div>
+  </div>
+</div>

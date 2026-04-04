@@ -1,49 +1,139 @@
-.login-page {
-  min-height: 100vh;
-  width: 100%;
-  background: linear-gradient(135deg, #6d28d9 0%, #7c3aed 40%, #a78bfa 100%);
+.main-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.left-section {
+  flex: 1;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-section img {
+  width: 65%;
+  max-width: 450px;
+}
+
+.right-section {
+  flex: 1;
+  background: #1e73d8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 80px;
+  border-bottom-left-radius: 80px;
+  position: relative;
+}
+
+.right-section::after {
+  content: "";
+  position: absolute;
+  bottom: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.right-section::before {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 260px;
+  height: 260px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
 }
 
 .login-card {
-  width: min(420px, 95%);
-  border-radius: 1.2rem;
-  border: 1px solid rgba(167, 139, 250, 0.3);
-  overflow: hidden;
+  width: 320px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  z-index: 1;
 }
 
-.login-header h2 {
-  margin: 0;
+.login-card h2 {
+  margin-bottom: 5px;
+  font-weight: 600;
 }
 
-.login-header p {
-  margin: 0;
-  color: #6b7280;
-}
-
-.login-footer {
-  font-size: 0.95rem;
-}
-
-.login-footer strong {
-  color: #0f172a;
-}
-
-.login-error {
-  background: rgba(254, 226, 226, 0.9);
-  border-color: rgba(248, 113, 113, 0.5);
-  color: #b91c1c;
+.subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
 }
 
 .login-error {
-  background: rgba(254, 226, 226, 0.9);
-  border-color: rgba(248, 113, 113, 0.5);
+  background: rgba(254, 226, 226, 0.95);
+  border: 1px solid rgba(248, 113, 113, 0.6);
   color: #b91c1c;
+  border-radius: 0.9rem;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  text-align: left;
 }
 
-input[pInputText] {
-  min-height: 3rem;
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 30px;
+  margin-bottom: 15px;
 }
 
-:host ::ng-deep .p-button.p-button-lg {
-  min-height: 3.4rem;
+.input-group i {
+  margin-right: 10px;
+  color: #999;
+  font-size: 1.2rem;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1e73d8;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.forgot {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #888;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .left-section {
+    display: none;
+  }
+
+  .right-section {
+    border-radius: 0;
+  }
 }
